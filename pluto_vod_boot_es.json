@@ -1,0 +1,558 @@
+{
+  "servers": {
+    "api": "https://api.pluto.tv",
+    "channels": "https://service-channels.clusters.pluto.tv",
+    "vod": "https://service-vod.clusters.pluto.tv",
+    "stitcher": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv",
+    "analytics": "https://sp.pluto.tv",
+    "watchlist": "https://service-watchlist-use1-1.prd.pluto.tv",
+    "search": "https://service-media-search.clusters.pluto.tv",
+    "concierge": "https://service-concierge.clusters.pluto.tv",
+    "preferences": "",
+    "campaigns": "https://service-campaigns-use1-1.prd.pluto.tv",
+    "users": "https://service-users.clusters.pluto.tv",
+    "recommender": "",
+    "catalog": "https://service-media-catalog.clusters.pluto.tv",
+    "stitcherDash": "https://cfd-v4-service-stitcher-dash-use1-1.prd.pluto.tv",
+    "pause": "https://service-ad-image.prd.pluto.tv",
+    "carousel": "https://service-carousel-builder-use1-1.prd.pluto.tv",
+    "features": "https://service-features-use1-1.prd.pluto.tv",
+    "hub": "https://service-hub-builder-use1-1.prd.pluto.tv"
+  },
+  "features": {
+    "liveTVCategoryShow": true,
+    "showCaptions": false,
+    "phoenix5EventsUse": true,
+    "accountManagement": {
+      "url": "https://pluto.tv/account/manage-account"
+    },
+    "disableKidsContentTracking": true,
+    "users": true,
+    "privacyPolicyShow": true,
+    "touNotification": {
+      "acceptanceRequired": false,
+      "disableOnSessionCount": 2,
+      "effectiveDate": "2022-11-14T00:00:00.000Z",
+      "endDate": "2022-11-14T00:00:00.000Z",
+      "isModal": false,
+      "msgOverride": "",
+      "startDate": "2022-10-15T00:00:00.000Z",
+      "touUrl": "https://corporate.pluto.tv/new-condiciones-de-uso"
+    },
+    "watchFromStartWebChanges": true,
+    "accountDeletionUrl": "pluto.tv/account/delete-account",
+    "sentry": true,
+    "useStitcherSessionV3": true,
+    "NPAWUse": true,
+    "preferences": false,
+    "chromecastEnabled": true,
+    "heroCarouselPausable": true,
+    "search": {
+      "prompt": {
+        "intervals": [
+          1,
+          3,
+          7,
+          20
+        ]
+      },
+      "recommendations": false,
+      "toolTip": false,
+      "voiceEnabled": false
+    },
+    "heroCarousel": true,
+    "id3Tags": {
+      "dashEnabled": true,
+      "hlsEnabled": true,
+      "omsdkEnabled": true
+    },
+    "extendGuideUse": true,
+    "peekViewUse": false,
+    "watchlistSyncSec": 120,
+    "phoenixUse": true,
+    "activateShow": false,
+    "kidsModePrivacyPolicy": "privacy.paramount.com/childrens-short",
+    "endCard": {
+      "nextEpisode": {
+        "contentMarkupEnabled": true,
+        "countDownDurationWithCM": 15,
+        "countDownDurationWithoutCM": 25,
+        "isEnabled": true,
+        "offset": 25
+      },
+      "nextMovie": {
+        "contentMarkupEnabled": false,
+        "countDownDurationWithCM": 30,
+        "countDownDurationWithoutCM": 30,
+        "isEnabled": true,
+        "offset": 240
+      },
+      "nextSeries": {
+        "contentMarkupEnabled": false,
+        "countDownDurationWithCM": 30,
+        "countDownDurationWithoutCM": 15,
+        "isEnabled": true,
+        "offset": 15
+      },
+      "prefetchSeconds": 60
+    },
+    "clickableAdSmallSize": true,
+    "enableGPP": true,
+    "removeChannelNumbers": true,
+    "searchMenuItemOnL1": true,
+    "termsOfUse": "legal.paramount.com/plutotv/terms-of-use",
+    "supportedLanguage": "en",
+    "adPodProgress": {
+      "hasAdLabel": false,
+      "treatment": 1
+    },
+    "resumePointsUpdateFrequencyInMs": 30000,
+    "rmfEnabled": true,
+    "forceUpdate": false,
+    "channelTimelineView": false,
+    "watchlist": true,
+    "privacyPolicy": "privacy.paramount.com/policy",
+    "enableGenerateOverrideDebugLog": true,
+    "askUserToReview": false,
+    "useTMSID": false,
+    "idleBehavior": false,
+    "nowNextGuide": true,
+    "websiteDisableSP": true,
+    "vodLabel": "Free Movies & TV Shows",
+    "blazeUse": false,
+    "vodShow": true,
+    "useChannelsText": false,
+    "legalNotice": "legal.paramount.com/plutotv/legal-notice",
+    "redfast": true,
+    "websiteDisableS": true,
+    "installCheck": true,
+    "privacyPolicyVersion": 1,
+    "newEPG": true,
+    "userAccounts": {
+      "accountDeletion": true,
+      "dateOfBirthConfig": {},
+      "dateOfBirthField": false,
+      "genderField": false,
+      "marketingDoubleOptIn": false,
+      "marketingOptIn": true,
+      "minAge": 18,
+      "nameField": true,
+      "postalCodeField": false
+    },
+    "legacyEventsUse": false,
+    "useTCF": true,
+    "supportPage": "https://support.pluto.tv/s/?language=es",
+    "hlsEventVodEnabled": true,
+    "appleTvFocusEffectsEnabled": true,
+    "adGracePeriod": {
+      "midGracePeriod": 15,
+      "startGracePeriod": 20
+    },
+    "UIEventUse": true,
+    "useUUC": true,
+    "signUpNamePlaceholder": {
+      "key": "name_optional_placeholder"
+    },
+    "scrubberUse": true,
+    "pauseAdPod": true,
+    "drmDash": {
+      "enableFallback": false,
+      "enableVll": true,
+      "enableVod": true,
+      "supportDashIf": false,
+      "supportEventVod": false
+    },
+    "policymessages": {
+      "moreInfo": false,
+      "prompt": false
+    },
+    "twelveHourExtTimeline": true
+  },
+  "session": {
+    "sessionID": "bd50727d-0670-11f2-a4c4-5696ae51e1ff",
+    "clientIP": "83.50.115.160",
+    "countryCode": "ES",
+    "activeRegion": "ES",
+    "city": "L'hospitalet De Llobregat",
+    "postalCode": "08901",
+    "preferredLanguage": "en",
+    "deviceType": "web",
+    "deviceMake": "chrome",
+    "deviceModel": "web",
+    "logLevel": "DEFAULT",
+    "clientID": "5d6dc069-3d66-456e-b9da-bc7543007883",
+    "clientDeviceType": 0,
+    "marketingRegion": "ES",
+    "restartThresholdMS": 1800000
+  },
+  "EPG": [
+    {
+      "name": "Archivos Forenses",
+      "id": "5f984f4a09e92d0007d74647",
+      "isStitched": true,
+      "slug": "archivos-forenses-es",
+      "categoryIDs": [
+        "619044a79541940007d1b7bf"
+      ],
+      "stitched": {
+        "paths": [
+          {
+            "type": "hls",
+            "path": "/stitch/hls/channel/5f984f4a09e92d0007d74647/master.m3u8"
+          }
+        ]
+      },
+      "images": [
+        {
+          "type": "colorLogoPNG",
+          "style": "wide",
+          "ratio": 0.2857142857142857,
+          "defaultWidth": 280,
+          "defaultHeight": 80,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/colorLogoPNG_1763542909820.png"
+        },
+        {
+          "type": "colorLogoSVG",
+          "style": "wide",
+          "ratio": 0.2857142857142857,
+          "defaultWidth": 280,
+          "defaultHeight": 80,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/colorLogoSVG_1763542907636.svg"
+        },
+        {
+          "type": "solidLogoPNG",
+          "style": "wide",
+          "ratio": 0.2857142857142857,
+          "defaultWidth": 280,
+          "defaultHeight": 80,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/solidLogoPNG_1763542909507.png"
+        },
+        {
+          "type": "solidLogoSVG",
+          "style": "wide",
+          "ratio": 0.2857142857142857,
+          "defaultWidth": 280,
+          "defaultHeight": 80,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/solidLogoSVG_1763542908792.svg"
+        },
+        {
+          "type": "logo",
+          "style": "wide",
+          "ratio": 0.2857142857142857,
+          "defaultWidth": 280,
+          "defaultHeight": 80,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/logo.png?fit=fill&fm=png&h=80&w=280"
+        },
+        {
+          "type": "featuredImage",
+          "style": "tall",
+          "ratio": 1.7777777777777777,
+          "defaultWidth": 1560,
+          "defaultHeight": 878,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/featuredImage_1763542907955.jpg?fill=blur&fit=fill&fm=jpg&h=900&q=75&w=1600"
+        },
+        {
+          "type": "hero",
+          "style": "square",
+          "ratio": 1,
+          "defaultWidth": 660,
+          "defaultHeight": 660,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/thumbnail_1763542909155.jpg?fill=blur&fit=fill&fm=jpg&h=660&q=75&w=660"
+        },
+        {
+          "type": "tileColor",
+          "style": "wide",
+          "ratio": 0.25,
+          "defaultWidth": 660,
+          "defaultHeight": 150,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600"
+        },
+        {
+          "type": "tileGrayscale",
+          "style": "wide",
+          "ratio": 0.25,
+          "defaultWidth": 660,
+          "defaultHeight": 150,
+          "url": "http://images.pluto.tv/channels/5f984f4a09e92d0007d74647/tileGrayscale.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600"
+        }
+      ],
+      "number": 3,
+      "timelines": [
+        {
+          "start": "2027-01-02T05:22:02.000Z",
+          "stop": "2027-01-02T05:47:02.000Z",
+          "title": "Archivos Forenses: Mentiras verdaderas",
+          "_id": "6b253392de97f3a0d889dcb9",
+          "episode": {
+            "_id": "60d18d5c28f1d30013ed5ab6",
+            "name": "Mentiras verdaderas",
+            "rating": "+12",
+            "originalContentDuration": 1335000,
+            "genre": "Crime",
+            "description": "En el verano de 1986, el cuerpo de Kathleen Lipscomb fue encontrado en una carretera desierta en las afueras de San Antonio. Pasaron meses, luego años, y el crimen nunca se resolvió.",
+            "slug": "mentiras-verdaderas-2005-8-27",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T05:47:02.000Z",
+          "stop": "2027-01-02T06:12:02.000Z",
+          "title": "Archivos Forenses: Cama de mentiras",
+          "_id": "6b253392de97f3a0d889dbe3",
+          "episode": {
+            "_id": "60d2db7afad1f80013b349ff",
+            "name": "Cama de mentiras",
+            "rating": "+12",
+            "originalContentDuration": 1335000,
+            "genre": "Crime",
+            "description": "Un policía retirado es descubierto en su cama, muerto de una sola herida de bala en la cabeza. Su esposa primero dice que el motivo fue un robo; luego le dice a la policía que se suicidó.",
+            "slug": "cama-de-mentiras-2005-8-28",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T06:12:02.000Z",
+          "stop": "2027-01-02T06:37:02.000Z",
+          "title": "Archivos Forenses: Cuando el humo se disipa",
+          "_id": "6b253392de97f3a0d889df54",
+          "episode": {
+            "_id": "60d2db7afad1f80013b349e7",
+            "name": "Cuando el humo se disipa",
+            "rating": "+12",
+            "originalContentDuration": 1335000,
+            "genre": "Crime",
+            "description": "Un incendio sospechoso arrasó un apartamento y mató a dos mujeres jóvenes. La causa del incendio y la identidad de las víctimas no estaban claras. Pero una mirada más cercana a la escena del incendio reveló algo escondido en las cenizas.",
+            "slug": "cuando-el-humo-se-disipa-2005-8-29",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T06:37:02.000Z",
+          "stop": "2027-01-02T07:02:02.000Z",
+          "title": "Archivos Forenses: El poder de las flores",
+          "_id": "6b253392de97f3a0d889dab6",
+          "episode": {
+            "_id": "60d2db7afad1f80013b349f6",
+            "name": "El poder de las flores",
+            "rating": "+12",
+            "originalContentDuration": 1335000,
+            "genre": "Documentary",
+            "description": "Dos hombres diferentes llamaron a la policía para denunciar el mismo asesinato. Al parecer, ninguno sabía que el otro había llamado. La investigación descubrió circunstancias aún más inusuales.",
+            "slug": "el-poder-de-las-flores-2005-8-30",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T07:02:02.000Z",
+          "stop": "2027-01-02T07:27:02.000Z",
+          "title": "Archivos Forenses: Vidas pasadas",
+          "_id": "6b253392de97f3a0d889de56",
+          "episode": {
+            "_id": "60d2db7bfad1f80013b34a24",
+            "name": "Vidas pasadas",
+            "rating": "+12",
+            "originalContentDuration": 1335000,
+            "genre": "Crime",
+            "description": "El cuerpo de un rico empresario estadounidense fue encontrado en su auto de alquiler. Los dientes y fragmentos de huesos fueron los únicos restos.",
+            "slug": "vidas-pasadas-2005-8-31",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T07:27:02.000Z",
+          "stop": "2027-01-02T07:53:59.000Z",
+          "title": "Archivos Forenses",
+          "_id": "6b253392de97f3a0d889db3f",
+          "episode": {
+            "_id": "618e7400883110001a997799",
+            "name": "Cambio y fuera",
+            "rating": "+12",
+            "originalContentDuration": 1332000,
+            "genre": "Crime",
+            "description": "Cuando una bomba casera estalló en una casa rural, la policía no tenía idea de quién era el responsable.",
+            "slug": "cambio-y-fuera-2005-8-32-ptv2",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T07:53:59.000Z",
+          "stop": "2027-01-02T08:20:58.000Z",
+          "title": "Archivos Forenses",
+          "_id": "6b253392de97f3a0d889df9e",
+          "episode": {
+            "_id": "618e741a883110001a997f33",
+            "name": "Muerte por un vendedor",
+            "rating": "+12",
+            "originalContentDuration": 1334000,
+            "genre": "Crime",
+            "description": "Nadie en una tranquila comunidad residencial vio nada inusual el día en que uno de sus vecinos fue brutalmente atacado y asesinado.",
+            "slug": "muerte-por-un-vendedor-2005-8-33-ptv2",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T08:20:58.000Z",
+          "stop": "2027-01-02T08:45:58.000Z",
+          "title": "Archivos Forenses: Red de seducción",
+          "_id": "6b253392de97f3a0d889e038",
+          "episode": {
+            "_id": "60d2db7bfad1f80013b34a1a",
+            "name": "Red de seducción",
+            "rating": "+12",
+            "originalContentDuration": 1335000,
+            "genre": "Crime",
+            "description": "Bruce Miller fue asesinado a tiros en la oficina del negocio de depósito de chatarra que poseía. La escena del crimen estaba casi inmaculada.",
+            "slug": "red-de-seduccion-2005-8-34",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T08:45:58.000Z",
+          "stop": "2027-01-02T09:12:55.000Z",
+          "title": "Archivos Forenses",
+          "_id": "6b253392de97f3a0d889dc61",
+          "episode": {
+            "_id": "618e740d883110001a997ae5",
+            "name": "El suelo como testigo",
+            "rating": "+12",
+            "originalContentDuration": 1332000,
+            "genre": "Crime",
+            "description": "Un tiroteo desde un vehículo deja un hombre muerto y otro gravemente herido. Las llamadas de teléfonos celulares y los casquillos de bala apuntan a un sospechoso.",
+            "slug": "el-suelo-como-testigo-2004-8-35-ptv2",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        },
+        {
+          "start": "2027-01-02T09:12:55.000Z",
+          "stop": "2027-01-02T09:39:53.000Z",
+          "title": "Archivos Forenses",
+          "_id": "6b253392de97f3a0d889e061",
+          "episode": {
+            "_id": "618e7417883110001a997e4b",
+            "name": "Confesiones disparejas",
+            "rating": "+12",
+            "originalContentDuration": 1333000,
+            "genre": "Crime",
+            "description": "Cuando Rosemary Anderson es encontrada muerta a un lado de la carretera, su novio se convierte en el principal sospechoso.",
+            "slug": "confesiones-disparejas-2005-8-36-ptv2",
+            "series": {
+              "_id": "5fbbebca2aac7a001a5c90ae",
+              "name": "Archivos Forenses",
+              "slug": "forensic-files-es",
+              "type": "tv"
+            },
+            "distributeAs": {
+              "AVOD": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "ratings": {
+    "+7": {
+      "displayName": "+7",
+      "image": ""
+    },
+    "+12": {
+      "displayName": "+12",
+      "image": ""
+    },
+    "TP": {
+      "displayName": "TP",
+      "image": ""
+    },
+    "+18": {
+      "displayName": "+18",
+      "image": ""
+    },
+    "+16": {
+      "displayName": "+16",
+      "image": ""
+    },
+    "X": {
+      "displayName": "X",
+      "image": ""
+    }
+  },
+  "startingChannel": {
+    "id": "5f984f4a09e92d0007d74647",
+    "slug": "archivos-forenses-es"
+  },
+  "stitcherParams": "advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=5d6dc069-3d66-456e-b9da-bc7543007883&clientModelNumber=1.0.0&country=ES&deviceDNT=false&deviceId=5d6dc069-3d66-456e-b9da-bc7543007883&deviceLat=41.3600&deviceLon=2.1000&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=ES&serverSideAds=false&sessionID=bd50727d-0670-11f2-a4c4-5696ae51e1ff&sid=bd50727d-0670-11f2-a4c4-5696ae51e1ff&userId=",
+  "serverTime": "2027-01-02T05:52:48.417Z",
+  "refreshInSec": 28800,
+  "isSuspicious": false
+}
